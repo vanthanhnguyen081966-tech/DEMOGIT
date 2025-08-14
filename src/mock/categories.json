@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Siro",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/si-ro.png"
+  },
+  {
+    "id": 2,
+    "name": "Mứt",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/mut.png"
+  },
+  {
+    "id": 3,
+    "name": "Đồ ăn vặt",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/do-an-vat.png"
+  },
+  {
+    "id": 4,
+    "name": "Sữa các loại",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/sua-cac-loai.png"
+  },
+  {
+    "id": 5,
+    "name": "Bột sữa, bột vị",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/botsua.png"
+  },
+  {
+    "id": 6,
+    "name": "Trà pha chế",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/tra-pha-che.png"
+  },
+  {
+    "id": 7,
+    "name": "Kem topping pha chế",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/kem-topping.png"
+  },
+  {
+    "id": 8,
+    "name": "Trái cây cấp đông",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/trai-cay-cap-dong.png"
+  },
+  {
+    "id": 9,
+    "name": "Hoa quả ngâm, đóng hộp",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/hoa-qua-ngam.png"
+  },
+  {
+    "id": 10,
+    "name": "Dụng cụ, máy móc pha chế",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/may-moc.png"
+  }
+]

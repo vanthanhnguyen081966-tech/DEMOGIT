@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "categoryId": 1,
+    "name": "Siro monin 700ml vị dâu",
+    "price": 67900,
+    "originalPrice": 69900,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/monin-dau-min.JPG",
+    "detail": "Siro Monin là lựa chọn hoàn hảo để mang đến hương vị ngọt ngào và thơm mát của dâu tây chín mọng cho các món đồ uống và món tráng miệng."
+  },
+  {
+    "id": 2,
+    "categoryId": 1,
+    "name": "Siro monin 700ml vị vỏ cam",
+    "price": 27900,
+    "originalPrice": 30000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/monin-vo-cam-min.JPG",
+    "detail": "Siro Monin là lựa chọn hoàn hảo để mang đến hương vị ngọt ngào và thơm mát của dâu tây chín mọng cho các món đồ uống và món tráng miệng."
+  },
+  {
+    "id": 3,
+    "categoryId": 1,
+    "name": "Siro monin 700ml vị chanh vàng",
+    "price": 313000,
+    "originalPrice": 500000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/monin-chanh-vang-min.JPG",
+    "detail": "Siro Monin là lựa chọn hoàn hảo để mang đến hương vị ngọt ngào và thơm mát của dâu tây chín mọng cho các món đồ uống và món tráng miệng."
+  },
+  {
+    "id": 4,
+    "categoryId": 1,
+    "name": "Siro davinci vị đào",
+    "price": 150000,
+    "originalPrice": 300000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/davinci-dao-min.JPG",
+    "detail": "Siro Davinci vị đào mang hương vị ngọt thanh, thơm dịu của đào chín, thích hợp pha chế trà, soda, cocktail hay dùng kèm tráng miệng."
+  },
+  {
+    "id": 5,
+    "categoryId": 1,
+    "name": "Siro davinci vị sả",
+    "price": 150000,
+    "originalPrice": 300000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/davinci-sa-min.JPG",
+    "detail": "Siro Davinci mang hương vị ngọt thanh, thơm dịu của đào chín, thích hợp pha chế trà, soda, cocktail hay dùng kèm tráng miệng."
+  },
+  {
+    "id": 6,
+    "categoryId": 1,
+    "name": "Siro maulin vị đào",
+    "price": 150000,
+    "originalPrice": 300000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/maulin-dao-min.JPG",
+    "detail": "Siro Maulin là dòng siro pha chế cao cấp, được sản xuất từ nguyên liệu chọn lọc, mang hương vị đậm đà và màu sắc tự nhiên."
+  },
+  {
+    "id": 7,
+    "categoryId": 1,
+    "name": "Siro maulin vị dưa lưới",
+    "price": 150000,
+    "originalPrice": 300000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/maulin-dua-gang-min.JPG",
+    "detail": "Siro Maulin là dòng siro pha chế cao cấp, được sản xuất từ nguyên liệu chọn lọc, mang hương vị đậm đà và màu sắc tự nhiên."
+  },
+  {
+    "id": 8,
+    "categoryId": 4,
+    "name": "Sữa tươi vinamilk không đường",
+    "price": 409000,
+    "originalPrice": 420000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/tuoi-vnm-min.JPG",
+    "detail": "Sữa tươi Vinamilk không đường được làm từ 100% sữa bò tươi nguyên chất, giữ trọn dưỡng chất và hương vị tự nhiên."
+  },
+  {
+    "id": 9,
+    "categoryId": 4,
+    "name": "Sữa tươi happyparn",
+    "price": 250000,
+    "originalPrice": 270000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/tuoi-happy-min.JPG",
+    "detail": "Sữa tươi Happy Farm được làm từ nguồn sữa bò tươi nguyên chất, giàu canxi, protein và vitamin, giúp hỗ trợ xương chắc khỏe và tăng cường sức đề kháng."
+  },
+  {
+    "id": 10,
+    "categoryId": 4,
+    "name": "Sữa tươi milklab",
+    "price": 350000,
+    "originalPrice": 370000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/tuoi-milk-lap-min.JPG",
+    "detail": "Sữa tươi MILKLAB là dòng sữa cao cấp từ Úc, được thiết kế chuyên biệt cho pha chế cà phê, giúp tạo lớp bọt mịn, bền và hương vị cân bằng."
+  },
+  {
+    "id": 11,
+    "categoryId": 4,
+    "name": "Sữa đặc NSPN xanh lá",
+    "price": 45000,
+    "originalPrice": 50000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/nspn-xanh-la-min.JPG",
+    "detail": "Sữa đặc Ngôi Sao Phương Nam xanh lá là sản phẩm của Vinamilk, có hương vị béo ngậy, ngọt dịu, dễ hòa tan."
+  },
+  {
+    "id": 12,
+    "categoryId": 4,
+    "name": "Sữa đặc NSPN xanh dương",
+    "price": 15000,
+    "originalPrice": 20000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/nspn-xanh-duong-min.JPG",
+    "detail": "Sữa đặc Ngôi Sao Phương Nam là sản phẩm của Vinamilk, có hương vị béo ít ngậy, ngọt dịu nhẹ, dễ hòa tan."
+  },
+  {
+    "id": 13,
+    "categoryId": 3,
+    "name": "Bỏng Phúc An vị phômai",
+    "price": 50000,
+    "originalPrice": 60000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/bong-phomai-min.JPGw",
+    "detail": "Bỏng Phúc An là món giòn ngon, hòa quyện hương vị béo ngậy đặc trưng của phô mai. Sản phẩm được chế biến từ nguyên liệu chọn lọc, đóng gói tiện lợi."
+  },
+  {
+    "id": 14,
+    "categoryId": 3,
+    "name": "Bỏng Phúc An vị đường đen",
+    "price": 90000,
+    "originalPrice": 100000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/bong-duong-den-min.JPG",
+    "detail": "Bỏng Phúc An là món giòn ngon, hòa quyện hương vị béo ngậy đặc trưng của phô mai. Sản phẩm được chế biến từ nguyên liệu chọn lọc, đóng gói tiện lợi."
+  },
+  {
+    "id": 15,
+    "categoryId": 3,
+    "name": "Bỏng Phúc An vị matcha",
+    "price": 120000,
+    "originalPrice": 130000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/bong-matcha-min.JPG",
+    "detail": "Bỏng Phúc An là món giòn ngon, hòa quyện hương vị béo ngậy đặc trưng của phô mai. Sản phẩm được chế biến từ nguyên liệu chọn lọc, đóng gói tiện lợi."
+  },
+  {
+    "id": 16,
+    "categoryId": 3,
+    "name": "Bỏng Phúc An vị caramel",
+    "price": 60000,
+    "originalPrice": 70000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/bong-caramel-min.JPG",
+    "detail": "Bỏng Phúc An là món giòn ngon, hòa quyện hương vị béo ngậy đặc trưng của phô mai. Sản phẩm được chế biến từ nguyên liệu chọn lọc, đóng gói tiện lợi."
+  },
+  {
+    "id": 17,
+    "categoryId": 6,
+    "name": "Hồng trà Phúc An 500gr",
+    "price": 150000,
+    "originalPrice": 160000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/phuc-an-hong-tra-min.JPG",
+    "detail": "Hồng trà Phúc An là trà đen chất lượng, được chọn lọc từ những búp trà tươi, trải qua quy trình lên men tự nhiên, mang hương thơm đậm đà và vị chát dịu đặc trưng."
+  },
+  {
+    "id": 18,
+    "categoryId": 6,
+    "name": "Trà xanh lài Phúc An 500gr",
+    "price": 20000,
+    "originalPrice": 25000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/phuc-an-tra-xanh-lai-min.JPG",
+    "detail": "Trà xanh lài Phúc An 500g kết hợp vị thanh mát của trà xanh và hương thơm dịu của hoa lài, thích hợp pha nóng hoặc lạnh, mang lại cảm giác thư giãn, sảng khoái."
+  },
+  {
+    "id": 19,
+    "categoryId": 6,
+    "name": "Trà cozy nhãn vàng 100 gói nhỏ",
+    "price": 120000,
+    "originalPrice": 130000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/lipton-100-tep-min.JPG",
+    "detail": "Trà Cozy nhãn vàng được làm từ những búp trà tuyển chọn, mang hương vị đậm đà và màu nước vàng óng."
+  },
+  {
+    "id": 20,
+    "categoryId": 6,
+    "name": "Trà cozy hòa tan vị chanh",
+    "price": 180000,
+    "originalPrice": 200000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/cozy-chanh-min.JPG",
+    "detail": "rà Cozy hòa tan vị chanh kết hợp hương trà đậm đà và vị chanh tươi mát, dễ pha chế, tiện lợi mang theo."
+  },
+  {
+    "id": 21,
+    "categoryId": 2,
+    "name": "Mứt boduo vị ổi hồng",
+    "price": 70000,
+    "originalPrice": 80000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/boduo-oi-hong-min.JPG",
+    "detail": "Mứt Boduo có hương thơm đặc trưng và vị ngọt thanh xen chút chua nhẹ của ổi chín. Sản phẩm thích hợp pha chế trà trái cây, soda, smoothie."
+  },
+  {
+    "id": 22,
+    "categoryId": 2,
+    "name": "Mứt boduo vị việt quất quả",
+    "price": 50000,
+    "originalPrice": 60000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/boduo-viet-quat-qua-min.JPG",
+    "detail": "Mứt Boduo có hương thơm đặc trưng và vị ngọt thanh xen chút chua nhẹ của ổi chín. Sản phẩm thích hợp pha chế trà trái cây, soda, smoothie."
+  },
+  {
+    "id": 23,
+    "categoryId": 2,
+    "name": "Mứt boduo vị dưa lưới",
+    "price": 90000,
+    "originalPrice": 100000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/boduo-dua-luoi-min.JPG",
+    "detail": "Mứt Boduo có hương thơm đặc trưng và vị ngọt thanh xen chút chua nhẹ của ổi chín. Sản phẩm thích hợp pha chế trà trái cây, soda, smoothie."
+  },
+  {
+    "id": 24,
+    "categoryId": 7,
+    "name": "Whipping cream anchor 1Lit",
+    "price": 80000,
+    "originalPrice": 90000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/whip-anchor-min.JPG",
+    "detail": "Whipping Cream Anchor là kem sữa tươi cao cấp từ New Zealand, có độ béo vừa phải, hương vị thơm ngon và độ bông mịn ổn định."
+  },
+  {
+    "id": 25,
+    "categoryId": 9,
+    "name": "Đào ngâm countree 820gr",
+    "price": 150000,
+    "originalPrice": 160000,
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/dao-ngam-countree-min.JPG",
+    "detail": "Đào ngâm Countree được chế biến từ những quả đào chín mọng, giữ nguyên hương vị ngọt thanh và độ giòn tự nhiên."
+  }
+]

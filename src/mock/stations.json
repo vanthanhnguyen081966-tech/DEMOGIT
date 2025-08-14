@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "DULINGROUP",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/dulingroup.jpg",
+    "address": "1a, Bà Triệu, Hà Đông, Hà Nội, Việt Nam",
+    "location": {
+      "lat": 10.768746,
+      "lng": 106.728228
+    }
+  },
+  {
+    "id": 2,
+    "name": "CỬA HÀNG ĐỨC LINH - 1A BÀ TRIỆU",
+    "image": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/dulingroup.jpg",
+    "address": "Đối diện số 8, Bà Triệu, Hà Đông, Hà Nội, Việt Nam",
+    "location": {
+      "lat": 20.971432,
+      "lng": 105.779618
+    }
+  }
+]

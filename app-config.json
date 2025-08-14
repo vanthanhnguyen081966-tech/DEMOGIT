@@ -1,0 +1,23 @@
+{
+  "app": {
+    "title": "DULINGROUP",
+    "textColor": "white",
+    "headerColor": "#ffffff",
+    "statusBar": "transparent",
+    "actionBarHidden": true,
+    "hideAndroidBottomNavigationBar": false,
+    "hideIOSSafeAreaBottom": true,
+    "selfControlLoading": false
+  },
+  "listCSS": [],
+  "listSyncJS": [],
+  "listAsyncJS": [],
+  "template": {
+    "name": "zaui-market",
+    "apiUrl": "",
+    "oaIDtoOpenChat": "4318657068771012646",
+    "logoUrl": "https://raw.githubusercontent.com/vanthanhnguyen081966-tech/APPZALO/refs/heads/main/dulingroup.jpg",
+    "shopName": "DULINGROUP",
+    "shopAddress": "1A Bà Triệu, Hà Đông, Hà Nội"
+  }
+}
